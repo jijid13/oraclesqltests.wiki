@@ -23,15 +23,15 @@ in the build section choose execute shell script and define the environment vari
 
 ![](https://github.com/jijid13/oraclesqltests/blob/master/shell_script.png)
 
-"
-#!/bin/bash
-export DUMP_FILE_PATH=/home/jenkins/workspace/testoracle/dump/metadata.dmp
-export INIT_FILES=/home/jenkins/workspace/testoracle/init_files
-export SQL_PATH=/home/jenkins/workspace/testoracle/alters
-export SYSTEM_SQL_PATH=/home/jenkins/workspace/testoracle/system
-export IMPORT_SCHEMA=user1
-export SQLPLUS_USER=user1
-export SQLPLUS_PASSWORD=oracle
-
-/startup.sh
+" <br>
+\#!/bin/bash <br>
+export DUMP_FILE_PATH=/home/jenkins/workspace/testoracle/dump/metadata.dmp <br>
+export INIT_FILES=/home/jenkins/workspace/testoracle/init_files <br>
+export SQL_PATH=/home/jenkins/workspace/testoracle/alters <br>
+export SYSTEM_SQL_PATH=/home/jenkins/workspace/testoracle/system <br>
+export IMPORT_SCHEMA=user1 <br>
+export SQLPLUS_USER=user1 <br>
+export SQLPLUS_PASSWORD=oracle <br>
+ <br>
+/startup.sh <br>
 "
